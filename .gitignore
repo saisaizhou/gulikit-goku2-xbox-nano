@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.o
+*.zip
+*.log
+*.btsnoop
+NS36_V*.bin
